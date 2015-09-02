@@ -37,3 +37,5 @@ Getting started with the NodeMCU devkit on OSX:
   - Connect for great justice
 
 Happy Hacking!
+
+_Thanks to [François Guillier](http://www.guillier.org/blog/2015/06/wifi-with-esp8266-part-3/) for figuring most of this out!_
