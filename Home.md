@@ -11,3 +11,4 @@ Welcome to the nodemcu-devkit wiki!
 ### Pages
 
 * [[Getting Started on OSX]]
+* [[A Simple First Script]]
