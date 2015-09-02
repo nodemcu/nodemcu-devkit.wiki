@@ -1,4 +1,4 @@
-# Getting started with the NodeMCU devkit on OSX:
+Getting started with the NodeMCU devkit on OSX:
 
 * You will need to install the SiLabs [serial driver for the chip](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) ([direct link](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip))
 
