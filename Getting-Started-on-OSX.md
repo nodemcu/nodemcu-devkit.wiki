@@ -22,7 +22,7 @@ Getting started with the NodeMCU devkit on OSX:
     ```
     git clone https://github.com/themadinventor/esptool.git 
     cd esptool
-    python ./setup.py install
+    sudo python ./setup.py install
     ```
 
   - Hold down the "FLASH" button on the device and hit the "RST" button while doing so.
