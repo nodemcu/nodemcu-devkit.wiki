@@ -1,4 +1,4 @@
-Getting started with the NodeMCU devkit on OSX:
+Getting started with the NodeMCU devkit on OSX (for version 1.0):
 
 * You will need to install the SiLabs [serial driver for the chip](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) ([direct link](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip))
 
@@ -39,3 +39,18 @@ Getting started with the NodeMCU devkit on OSX:
 Happy Hacking!
 
 _Thanks to [François Guillier](http://www.guillier.org/blog/2015/06/wifi-with-esp8266-part-3/) for figuring most of this out!_
+
+Please note: If you have the older NodeMCU dev kit version (blue silkscreen, says Devkit 0.9 on the silkscreen) try these steps:
+
+  * You'll need the WCH serial driver: http://www.wch.cn/download/CH341SER_MAC_ZIP.html
+  * My module did not have a reset button wired. The simplest way to flash the ESP8266 for me was to:
+    - make note of the serial port. look out of something like: /dev/cu.wchusbserial...
+    - unplug the NodeMCU dev kit first
+    - press the FLASH button
+    - replug the NodeMCU dev kit
+    - wait a bit and then release the FLASH button
+    - start the flashing process with executing the terminal comands from above.
+
+To figure out the serial port, type in the Terminal:
+  ls /dev/cu.*
+
