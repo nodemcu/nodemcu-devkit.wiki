@@ -44,12 +44,12 @@ Please note: If you have the older NodeMCU dev kit version (blue silkscreen, say
 
   * You'll need the WCH serial driver: http://www.wch.cn/download/CH341SER_MAC_ZIP.html
   * My module did not have a reset button wired. The simplest way to flash the ESP8266 for me was to:
-    - make note of the serial port. look out of something like: /dev/cu.wchusbserial...
-    - unplug the NodeMCU dev kit first
-    - press the FLASH button
-    - replug the NodeMCU dev kit
-    - wait a bit and then release the FLASH button
-    - start the flashing process with executing the terminal comands from above.
+    - Make note of the serial port. Look out of something like: /dev/cu.wchusbserial...
+    - Unplug the NodeMCU dev kit first.
+    - Press the FLASH button and keep it pressed.
+    - Replug the NodeMCU dev kit,
+    - Wait a bit and then release the FLASH button.
+    - Start the flashing process with executing the terminal commands from above.
 
 To figure out the serial port, type in the Terminal:
   ls /dev/cu.*
