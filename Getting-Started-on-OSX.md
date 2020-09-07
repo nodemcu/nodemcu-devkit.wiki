@@ -1,6 +1,6 @@
 Getting started with the NodeMCU devkit on OSX (for version 1.0):
 
-* You will need to install the SiLabs [serial driver for the chip](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) ([direct link](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip))
+* You will need to install the SiLabs [serial driver for the chip](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) ([direct link](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip))
 
 * To connect to it, first install [CoolTerm](http://freeware.the-meiers.org/)
   - pick Options, then select the /dev/cu.SLAB_USBtoUART connection that those drivers created.
